@@ -3,9 +3,11 @@ A compiler for BrainFuck made in Python. Well it actually is an interpreter, but
 
 ### TODO:
 - [x] fix layout proportions
-- [ ] make the file_display show file name
+- [x] make the file_display show file name
+- [x] add in user input and output (, and .)
 - [ ] simplify imports
 - [ ] add in loops
-- [ ] add in user input and output
 - [ ] fix cloned display above in cmd
 - [ ] fix updating flashing issue
+- [ ] fix exiting with esc
+- [ ] fix pointer
